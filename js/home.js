@@ -37,7 +37,11 @@
   if (footerBrand) footerBrand.textContent = data.profile.siteTitle;
 
   document.getElementById("hero-code-note").textContent = data.profile.heroNote;
-  document.getElementById("hero-title").innerHTML = `${esc(displayName)}<span class="hero-title-accent">${esc(data.profile.roleHeadline)}</span>`;
+  const heroMain = data.profile.heroTitleMain || data.profile.roleHeadline;
+  const heroSub = data.profile.heroTitleSub || "";
+  document.getElementById("hero-title").innerHTML = heroSub
+    ? `<span class="hero-title-main">${esc(heroMain)}</span><span class="hero-title-accent">${esc(heroSub)}</span>`
+    : esc(heroMain);
   document.getElementById("hero-subtitle").textContent = data.profile.subTitle;
 
   // Dual Persona Card

@@ -14,7 +14,9 @@ window.SITE_DATA = {
     // 若有常用圈名 / CN，直接填在这里，例如 "小樱 / 尹成"，留空则默认显示真名
     nickname: "",
     roleHeadline: "程序员 × 二次元穿搭玩家",
-    subTitle: "白天落地制造业数字化与 AI 应用，下班切进自己的二次元小宇宙——偏爱精致裙摆、妆造与镜头里轻盈闪光的一面。",
+    heroTitleMain: "理性写代码的程序员",
+    heroTitleSub: "偏爱裙摆的穿搭玩家",
+    subTitle: "白天落地制造业数字化与 AI 应用，下班切进自己的二次元小宇宙——在代码之外，认真记录穿搭、妆造与镜头里轻盈闪光的一面。",
     heroNote: "// 09:00 MES & AI  ->  19:00 JK / Lolita / Cos",
     heroImage: "assets/images/hero-portrait.jpg",
     heroImageCaption: "看板主造型 · 粉蓝代码女仆立绘",
