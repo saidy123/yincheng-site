@@ -143,6 +143,11 @@
     )
     .join("");
 
+  const VALID_TONES = new Set(["sky", "matcha", "violet", "amber", "indigo", "obsidian"]);
+  function toneClass(tone) {
+    return VALID_TONES.has(tone) ? ` ${tone}` : "";
+  }
+
   function renderLookbook() {
     currentFiltered =
       activeCategory === "all"
@@ -151,7 +156,7 @@
 
     lookGrid.innerHTML = currentFiltered
       .map((item, idx) => {
-        const chipTone = item.tagTone === "sky" ? " sky" : item.tagTone === "matcha" ? " matcha" : "";
+        const chipTone = toneClass(item.tagTone);
         return `
         <button type="button" class="look-card" data-look-index="${idx}" id="look-card-${esc(item.id)}">
           <div class="look-img-box">
@@ -205,7 +210,7 @@
     lbImg.src = item.image;
     lbImg.alt = item.title;
     lbCat.textContent = item.categoryLabel;
-    lbCat.className = "chip" + (item.tagTone === "sky" ? " sky" : item.tagTone === "matcha" ? " matcha" : "");
+    lbCat.className = "chip" + toneClass(item.tagTone);
     lbTitle.textContent = item.title;
     lbSub.textContent = `${item.date} · ${item.location}`;
     lbCaption.textContent = item.caption;

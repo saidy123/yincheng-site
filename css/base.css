@@ -406,6 +406,26 @@ body.petals-off #petals-canvas {
   color: var(--matcha-deep);
 }
 
+.chip.violet {
+  background: #f2ecff;
+  color: #6b46c1;
+}
+
+.chip.amber {
+  background: #fef1e4;
+  color: #b45309;
+}
+
+.chip.indigo {
+  background: #eaefff;
+  color: #3730a3;
+}
+
+.chip.obsidian {
+  background: #f3ecee;
+  color: #9f1239;
+}
+
 /* Modals (Lookbook Lightbox & Journal Reader) */
 .modal-backdrop {
   position: fixed;

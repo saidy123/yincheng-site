@@ -22,49 +22,49 @@ window.SITE_DATA = {
     heroWardrobe: [
       {
         id: "maid",
-        label: "代码女仆",
+        label: "粉蓝看板",
         image: "assets/images/hero-portrait.jpg",
         caption: "看板主造型 · 粉蓝哥特代码女仆 + 小蓝鲸笔记本",
         tag: "Default Skin"
       },
       {
+        id: "whale",
+        label: "深海鲸蓝",
+        image: "assets/images/look-cosplay.jpg",
+        caption: "DeepSeek 鲸鱼蓝灵感 · 钴蓝冰青长发 + 抱小蓝鲸女仆装",
+        tag: "Ocean Blue"
+      },
+      {
         id: "jk",
-        label: "樱粉 JK",
+        label: "极光星芒",
         image: "assets/images/look-jk.jpg",
-        caption: "学院风换装 · 水手服 + 奶油麻花开衫与樱粉格裙",
-        tag: "JK Uniform"
+        caption: "Gemini 极光蓝紫灵感 · 星芒水手服 + 蓝紫格纹 JK",
+        tag: "Aurora JK"
       },
       {
         id: "lolita",
-        label: "草莓 Lolita",
+        label: "银白薄荷",
         image: "assets/images/look-lolita.jpg",
-        caption: "甜系洋装 · 草莓印花双层蕾丝裙摆 + 蕾丝洋伞",
-        tag: "Sweet Lolita"
+        caption: "GPT 银白仙气灵感 · 银发薄荷浅紫蕾丝 Lolita 洋装",
+        tag: "Silver Lolita"
       },
       {
         id: "hanfu",
-        label: "新中式",
+        label: "月夜靛金",
         image: "assets/images/look-hanfu.jpg",
-        caption: "国风仙气 · 樱粉冰蓝云纹轻纱 + 桃花团扇",
-        tag: "Neo-Hanfu"
-      },
-      {
-        id: "whale",
-        label: "鲸鱼女仆",
-        image: "assets/images/look-cosplay.jpg",
-        caption: "DeepSeek 彩蛋致敬 · 蓝白波浪蕾丝女仆 + 抱蓝鲸",
-        tag: "Whale Cos"
+        caption: "Kimi 星月靛蓝灵感 · 夜空长发 + 鎏金星河新中式",
+        tag: "Moonlit Hanfu"
       },
       {
         id: "cafe",
-        label: "探店常服",
+        label: "焦糖文学",
         image: "assets/images/look-cafe.jpg",
-        caption: "周末出游 · 贝雷帽背带裙 + 微单与草莓蛋糕",
-        tag: "Cafe OOTD"
+        caption: "Claude 暖橘黑金灵感 · 焦糖长发贝雷帽 + 复古咖啡馆",
+        tag: "Amber Literary"
       }
     ],
     stats: [
-      { value: "6+", label: "私藏造型与穿搭风格" },
+      { value: "7", label: "多巴胺多色系角色造型" },
       { value: "6", label: "落地制造业数字化项目" },
       { value: "6", label: "场企业 AI 实操培训" },
       { value: "∞", label: "代码与可爱的双倍热爱" }
@@ -73,9 +73,9 @@ window.SITE_DATA = {
     personas: {
       sweet: {
         badge: "CHARACTER SHEET · 另一面日常",
-        title: "粉蓝渐变发 × 代码发卡的二次元造型面",
-        quote: "喜欢精致的蕾丝裙摆、灵动的蝴蝶结和通透的日系人像光影；换上喜欢的穿搭、化好全妆的那一刻，烦恼全部退散。",
-        tags: ["JK 格裙", "甜系 Lolita", "深海女仆 Cos", "新中式国风", "日系自拍布光"],
+        title: "多色假发 × 标志代码发卡的二次元造型面",
+        quote: "不设限单一色系——从深海鲸鱼蓝、极光蓝紫、银白薄荷，到暗黑黑红、月夜靛金与焦糖暖橘，每一套换装都是全新的心情开关。",
+        tags: ["深海蓝女仆", "极光星芒 JK", "银白 Lolita", "暗黑甜酷", "星月新中式", "焦糖文学风"],
         currentMood: "隐藏设定：跳过诺神的秃头惩罚，悄悄点亮了「图灵的祝福」天赋树 ✨"
       },
       dev: {
@@ -89,122 +89,122 @@ window.SITE_DATA = {
   },
 
   lookbookCategories: [
-    { id: "all", label: "全部造型" },
-    { id: "jk", label: "JK 制服" },
-    { id: "lolita", label: "Lolita 甜系" },
-    { id: "casual", label: "日常软妹" },
-    { id: "hanfu", label: "新中式 / 汉服" },
-    { id: "cosplay", label: "鲸鱼女仆 Cos" },
-    { id: "cafe", label: "探店打卡" }
+    { id: "all", label: "全部多彩造型" },
+    { id: "cosplay", label: "深海鲸蓝" },
+    { id: "jk", label: "极光 JK" },
+    { id: "lolita", label: "银白 Lolita" },
+    { id: "casual", label: "暗黑甜酷" },
+    { id: "hanfu", label: "月夜新中式" },
+    { id: "cafe", label: "焦糖文学风" }
   ],
 
   lookbookItems: [
     {
       id: "whale-cosplay",
-      title: "深海蓝白鲸鱼女仆装",
+      title: "深海鲸蓝 · 钴蓝波浪女仆装",
       category: "cosplay",
-      categoryLabel: "鲸鱼女仆 Cos",
+      categoryLabel: "深海鲸蓝 · Cos",
       image: "assets/images/look-cosplay.jpg",
       date: "2026.07",
-      location: "全套立绘 · 致敬 DeepSeek 鲸鱼娘",
+      location: "全套立绘 · DeepSeek 鲸鱼娘色系灵感",
       tagTone: "sky",
-      caption: "平时项目里重度使用 DeepSeek 做企业知识问答，索性整了一套深海蓝白波浪蕾丝女仆装，抱着圆滚滚的小蓝鲸玩偶超治愈！",
+      caption: "平时项目里重度使用 DeepSeek 做企业知识问答，特意配了一整套钴蓝渐变冰青长发 + 蓝白波浪蕾丝女仆装，抱着小蓝鲸超治愈！",
       ootd: {
-        top: "深海钴蓝泡泡袖女仆连衣裙 + 白色波浪刺绣围裙与大缎带结",
-        skirt: "双层深蓝冰蓝交叉绑带百褶裙摆 + 白蕾丝花边",
-        wig: "樱花粉渐变冰蓝大波浪长发 + 蓝白蕾丝女仆头饰 & <> 发卡",
+        top: "深海藏蓝泡泡袖女仆连衣裙 + 白色花边围裙与冰蓝缎带结",
+        skirt: "双层深蓝冰青交叉绑带百褶裙摆 + 纯白蕾丝边",
+        wig: "钴蓝渐变水青色长卷发 + 深蓝双蝴蝶结 & <> 代码发卡",
         shoes: "白色提花过膝袜配蓝丝带 + 宝蓝色蝴蝶结玛丽珍鞋",
-        makeup: "宝石蓝粉渐变透亮眼妆 + 眼下桃粉元气腮红"
+        makeup: "深海宝石蓝通透眼妆 + 眼下清甜元气颊彩"
       }
     },
     {
       id: "sakura-jk",
-      title: "樱粉格裙学院 JK 制服",
+      title: "极光星芒 · 蓝紫学院 JK 制服",
       category: "jk",
-      categoryLabel: "JK 制服",
+      categoryLabel: "极光蓝紫 · JK",
       image: "assets/images/look-jk.jpg",
-      date: "2026.03",
-      location: "全套立绘 · 春日学院风",
-      tagTone: "pink",
-      caption: "奶白水手领配藏青边线，外搭奶油麻花针织开衫与樱粉蓝格百褶裙，书包上还挂着一只迷你小蓝鲸挂件。",
+      date: "2026.06",
+      location: "全套立绘 · Gemini 极光星芒色系灵感",
+      tagTone: "violet",
+      caption: "晴空蓝渐变紫罗兰长发配四角星芒领结扣，珍珠灰针织背心叠穿纯白水手服与蓝紫格裙，清澈又带点梦幻科技感。",
       ootd: {
-        top: "藏青双杠白水手服 + 樱花粉缎带领结 + 奶油宽松麻花开衫",
-        skirt: "粉灰藏青经典 45cm 锋利百褶格裙",
-        wig: "樱粉渐变冰蓝空气刘海长发 + 两侧粉色缎带小蝴蝶结",
-        shoes: "纯白蝴蝶结小腿袜 + 复古深棕乐福鞋",
-        makeup: "清透奶杏元气妆 + 细闪卧蚕提亮 + 蜜桃水光唇釉"
+        top: "蓝边纯白水手衬衫 + 珍珠灰针织马甲 + 蓝紫渐变四角星领结",
+        skirt: "皇家蓝 × 薰衣草紫 45cm 锋利百褶格裙",
+        wig: "晴空蓝渐变紫罗兰长发 + 四角星发饰 & <> 代码发卡",
+        shoes: "纯白紫丝带小腿袜 + 藏青色亮面学院乐福鞋 + 星芒书包",
+        makeup: "星光蓝紫细闪眼妆 + 清冷通透卧蚕提亮"
       }
     },
     {
       id: "strawberry-lolita",
-      title: "草莓奶油蕾丝甜系 Lolita",
+      title: "银白薄荷 · 圣洁蕾丝 Lolita",
       category: "lolita",
-      categoryLabel: "Lolita 甜系",
+      categoryLabel: "银白薄荷 · Lolita",
       image: "assets/images/look-lolita.jpg",
-      date: "2026.04",
-      location: "全套立绘 · 花园洋装",
-      tagTone: "pink",
-      caption: "繁复精致的双层草莓印花与奶油蕾丝花边，撑一把荷叶边洋伞，把二次元童话感直接穿在身上。",
+      date: "2026.05",
+      location: "全套立绘 · GPT 银白轻灵色系灵感",
+      tagTone: "matcha",
+      caption: "流光银白长发挑染淡淡浅紫，纯白繁复蕾丝公主裙点缀清凉薄荷绿缎带蝴蝶结，撑一把白蕾丝洋伞，通透得像云端精灵。",
       ootd: {
-        top: "粉白草莓印花姬袖 OP 连衣裙 + 胸前立体蝴蝶结与绑带",
-        skirt: "多层白蕾丝蛋糕裙摆 + 日常 48cm 轻盈软纱裙撑",
-        wig: "粉色渐变冰蓝柔顺长发 + 象牙白花边 KC 发箍",
-        shoes: "白色暗纹蕾丝连裤袜 + 樱花粉蝴蝶结玛丽珍鞋",
-        makeup: "草莓粉渐变大眼妆 + 根根分明漫画睫毛 + 镜面粉唇"
+        top: "纯白多层蕾丝泡泡袖 OP 洋装 + 薄荷青缎带立领蝴蝶结",
+        skirt: "白紫双层蛋糕蕾丝裙摆 + 日常 48cm 轻盈软纱裙撑",
+        wig: "月光银白渐变淡紫长卷发 + 珍珠蕾丝 KC 发箍 & <> 发卡",
+        shoes: "白色暗花蕾丝连裤袜 + 银白蝴蝶结玛丽珍鞋",
+        makeup: "清冷珠光白开水底妆 + 浅蓝紫晶莹眼妆"
       }
     },
     {
       id: "tokyo-casual",
-      title: "周末比耶 · 甜系软妹常服",
+      title: "暗黑曜石 · 黑红甜酷出街常服",
       category: "casual",
-      categoryLabel: "日常软妹",
+      categoryLabel: "暗黑红格 · 甜酷",
       image: "assets/images/look-casual.jpg",
-      date: "2026.05",
-      location: "全套立绘 · 日常出街公式",
-      tagTone: "pink",
-      caption: "最不挑场合的日常显瘦穿搭：微露肩针织开衫弱化肩宽，高腰爱心扣百褶裙拉长腿部比例，配一只粉色菱格爱心包。",
+      date: "2026.06",
+      location: "全套立绘 · Grok 黑红银链酷感灵感",
+      tagTone: "obsidian",
+      caption: "换掉软萌马卡龙，偶尔也要甜酷反差拉满！曜石黑短外套半露肩，配绯红领结、黑红格裙银链与黑透小腿袜，出街回头率爆表。",
       ootd: {
-        top: "浅樱粉麻花针织开衫 + 荷叶边白衬衣与粉色缎带结",
-        skirt: "干枯玫瑰粉高腰爱心皮带扣百褶短裙",
-        wig: "樱粉冰蓝半披发 + 银色 <> 代码发卡点缀",
-        shoes: "白蕾丝花边中筒袜 + 樱花粉厚底双搭扣玛丽珍鞋",
-        makeup: "轻透伪素颜奶油肌 + 极细棕色眼线 + 嫩粉果冻唇"
+        top: "曜石黑短款机能小外套 + 白蕾丝花边衬衣与绯红缎带结",
+        skirt: "经典黑红格纹高腰百褶短裙 + 金属银裤链",
+        wig: "乌黑挑染银灰挂耳染长发 + 黑色双蝴蝶结 & <> 代码发卡",
+        shoes: "透肤黑色蝴蝶结中筒袜 + 厚底暗黑银扣玛丽珍鞋",
+        makeup: "绯红宝石系下至眼妆 + 飒爽微扬立体眉眼"
       }
     },
     {
       id: "peach-hanfu",
-      title: "樱粉冰蓝 · 新中式国风轻纱",
+      title: "月夜星河 · 靛蓝鎏金新中式",
       category: "hanfu",
-      categoryLabel: "新中式 / 汉服",
+      categoryLabel: "月夜靛金 · 新中式",
       image: "assets/images/look-hanfu.jpg",
       date: "2026.04",
-      location: "全套立绘 · 东方国风融合",
-      tagTone: "sky",
-      caption: "盘扣立领、樱花刺绣与流动的渐层冰蓝轻纱广袖，手持透明桃花团扇，既有东方温柔又有二次元灵动感。",
+      location: "全套立绘 · Kimi 星月夜空色系灵感",
+      tagTone: "indigo",
+      caption: "深邃夜空蓝黑长发配弯月珍珠发簪，靛蓝轻纱广袖上织满金色星图与云纹，手摇半透星月团扇，温柔又神秘。",
       ootd: {
-        top: "樱粉盘扣刺绣新中式改良上衣 + 粉蓝渐变轻纱广袖",
-        skirt: "双层云纹百褶短裙 + 粉玉中国结流苏腰饰",
-        wig: "双小丸子桃花发饰半扎发 + 银色 <> 发卡",
-        shoes: "白色暗花蕾丝过膝袜 + 樱粉绣花搭扣小圆头鞋",
-        makeup: "桃花色眼尾微晕染 + 清透粉白修容 + 烟粉雾面唇泥"
+        top: "月夜靛蓝交领鎏金刺绣新中式上衣 + 星辰渐变薄纱广袖",
+        skirt: "靛金星月云纹短裙 + 玉佩流苏金色盘扣腰饰",
+        wig: "夜空蓝黑半扎双髻 + 弯月珍珠流苏发簪 & <> 代码发卡",
+        shoes: "白色蕾丝暗纹过膝袜 + 靛蓝金绣搭扣圆头鞋",
+        makeup: "星眸深靛蓝眼尾微晕染 + 清雅月光感提亮"
       }
     },
     {
       id: "weekend-cafe",
-      title: "贝雷帽与草莓蛋糕探店日常",
+      title: "焦糖文学 · 暖橘黑金复古咖啡馆",
       category: "cafe",
-      categoryLabel: "探店打卡",
+      categoryLabel: "焦糖黑金 · 文学风",
       image: "assets/images/look-cafe.jpg",
-      date: "2026.06",
-      location: "全套立绘 · 甜品与微单",
-      tagTone: "matcha",
-      caption: "戴上奶油贝雷帽、挂上银色微单，左手冰抹茶拿铁右手草莓蛋糕盒，这是属于程序员周末最完美的回血方式。",
+      date: "2026.05",
+      location: "全套立绘 · Claude 暖橙文学少女色系灵感",
+      tagTone: "amber",
+      caption: "一头温柔琥珀焦糖橘长发配巧克力贝雷帽，象牙白衬衣搭炭黑金纹背带长裙，捧着精装笔记与冰拿铁，安静又耐看。",
       ootd: {
-        top: "樱花粉荷叶边缎带长袖衬衫 + 奶油色羊毛贝雷帽",
-        skirt: "纯白高腰双排扣背带百褶裙",
-        wig: "樱花粉渐变冰蓝披肩长发 + 两侧小粉蝴蝶结",
-        shoes: "花边蕾丝短袜 + 樱花粉轻便乐福鞋",
-        makeup: "清甜日系自然妆 + 浅杏腮红 + 水润草莓唇膏"
+        top: "象牙白花边褶皱衬衣 + 焦糖砖红缎带结 + 深棕羊毛贝雷帽",
+        skirt: "炭黑色金边刺绣高腰背带百褶中长裙",
+        wig: "琥珀暖橘色柔顺波浪长发 + 银色 <> 代码发卡",
+        shoes: "奶油米白中筒袜 + 复古焦糖棕乐福鞋 + 银黑旁轴相机",
+        makeup: "暖琥珀大地色清透眼妆 + 奶茶杏子温柔腮红"
       }
     }
   ],
