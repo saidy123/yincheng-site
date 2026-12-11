@@ -17,7 +17,7 @@ window.SITE_DATA = {
     heroTitleMain: "理性写代码的程序员",
     heroTitleSub: "偏爱裙摆的穿搭玩家",
     subTitle: "白天落地制造业数字化与 AI 应用，下班切进自己的二次元小宇宙——在代码之外，认真记录穿搭、妆造与镜头里轻盈闪光的一面。",
-    heroNote: "// 09:00 MES & AI  ->  19:00 JK / Lolita / Cos",
+    heroBannerImage: "assets/images/hero-banner.jpg",
     heroImage: "assets/images/hero-portrait.jpg",
     heroImageCaption: "看板主造型 · 粉蓝代码女仆立绘",
     // 首屏立绘展示台支持一键实时换装预览（类似二游/AI娘角色设定官网站）

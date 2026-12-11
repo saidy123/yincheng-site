@@ -36,12 +36,13 @@
   const footerBrand = document.getElementById("footer-brand");
   if (footerBrand) footerBrand.textContent = data.profile.siteTitle;
 
-  document.getElementById("hero-code-note").textContent = data.profile.heroNote;
-  const heroMain = data.profile.heroTitleMain || data.profile.roleHeadline;
-  const heroSub = data.profile.heroTitleSub || "";
-  document.getElementById("hero-title").innerHTML = heroSub
-    ? `<span class="hero-title-main">${esc(heroMain)}</span><span class="hero-title-accent">${esc(heroSub)}</span>`
-    : esc(heroMain);
+  const srTitle = document.getElementById("hero-sr-title");
+  if (srTitle) srTitle.textContent = `${displayName}｜${data.profile.roleHeadline}`;
+  const bannerImg = document.getElementById("hero-banner-img");
+  if (bannerImg && data.profile.heroBannerImage) {
+    bannerImg.src = data.profile.heroBannerImage;
+    bannerImg.alt = `${displayName} · 二次元主视觉横幅插画`;
+  }
   document.getElementById("hero-subtitle").textContent = data.profile.subTitle;
 
   // Dual Persona Card
