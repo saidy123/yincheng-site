@@ -17,50 +17,50 @@ window.SITE_DATA = {
     heroTitleMain: "理性写代码的程序员",
     heroTitleSub: "偏爱裙摆的穿搭玩家",
     subTitle: "白天落地制造业数字化与 AI 应用，下班切进自己的二次元小宇宙——在代码之外，认真记录穿搭、妆造与镜头里轻盈闪光的一面。",
-    heroBannerImage: "assets/images/hero-banner.jpg",
-    heroImage: "assets/images/hero-portrait.jpg",
+    heroBannerImage: "assets/images/hero-banner.jpg?v=20261211b",
+    heroImage: "assets/images/hero-portrait.jpg?v=20261211b",
     heroImageCaption: "看板主造型 · 粉蓝代码女仆立绘",
     // 首屏立绘展示台支持一键实时换装预览（类似二游/AI娘角色设定官网站）
     heroWardrobe: [
       {
         id: "maid",
         label: "粉蓝看板",
-        image: "assets/images/hero-portrait.jpg",
+        image: "assets/images/hero-portrait.jpg?v=20261211b",
         caption: "看板主造型 · 粉蓝哥特代码女仆 + 小蓝鲸笔记本",
         tag: "Default Skin"
       },
       {
         id: "whale",
         label: "深海鲸蓝",
-        image: "assets/images/look-cosplay.jpg",
+        image: "assets/images/look-cosplay.jpg?v=20261211b",
         caption: "DeepSeek 鲸鱼蓝灵感 · 钴蓝冰青长发 + 抱小蓝鲸女仆装",
         tag: "Ocean Blue"
       },
       {
         id: "jk",
         label: "极光星芒",
-        image: "assets/images/look-jk.jpg",
+        image: "assets/images/look-jk.jpg?v=20261211b",
         caption: "Gemini 极光蓝紫灵感 · 星芒水手服 + 蓝紫格纹 JK",
         tag: "Aurora JK"
       },
       {
         id: "lolita",
         label: "银白薄荷",
-        image: "assets/images/look-lolita.jpg",
+        image: "assets/images/look-lolita.jpg?v=20261211b",
         caption: "GPT 银白仙气灵感 · 银发薄荷浅紫蕾丝 Lolita 洋装",
         tag: "Silver Lolita"
       },
       {
         id: "hanfu",
         label: "月夜靛金",
-        image: "assets/images/look-hanfu.jpg",
+        image: "assets/images/look-hanfu.jpg?v=20261211b",
         caption: "Kimi 星月靛蓝灵感 · 夜空长发 + 鎏金星河新中式",
         tag: "Moonlit Hanfu"
       },
       {
         id: "cafe",
         label: "焦糖文学",
-        image: "assets/images/look-cafe.jpg",
+        image: "assets/images/look-cafe.jpg?v=20261211b",
         caption: "Claude 暖橘黑金灵感 · 焦糖长发贝雷帽 + 复古咖啡馆",
         tag: "Amber Literary"
       }
@@ -106,7 +106,7 @@ window.SITE_DATA = {
       title: "深海鲸蓝 · 钴蓝波浪女仆装",
       category: "cosplay",
       categoryLabel: "深海鲸蓝 · Cos",
-      image: "assets/images/look-cosplay.jpg",
+      image: "assets/images/look-cosplay.jpg?v=20261211b",
       date: "2026.07",
       location: "全套立绘 · DeepSeek 鲸鱼娘色系灵感",
       tagTone: "sky",
@@ -124,7 +124,7 @@ window.SITE_DATA = {
       title: "极光星芒 · 蓝紫学院 JK 制服",
       category: "jk",
       categoryLabel: "极光蓝紫 · JK",
-      image: "assets/images/look-jk.jpg",
+      image: "assets/images/look-jk.jpg?v=20261211b",
       date: "2026.06",
       location: "全套立绘 · Gemini 极光星芒色系灵感",
       tagTone: "violet",
@@ -142,7 +142,7 @@ window.SITE_DATA = {
       title: "银白薄荷 · 圣洁蕾丝 Lolita",
       category: "lolita",
       categoryLabel: "银白薄荷 · Lolita",
-      image: "assets/images/look-lolita.jpg",
+      image: "assets/images/look-lolita.jpg?v=20261211b",
       date: "2026.05",
       location: "全套立绘 · GPT 银白轻灵色系灵感",
       tagTone: "matcha",
@@ -160,7 +160,7 @@ window.SITE_DATA = {
       title: "暗黑曜石 · 黑红甜酷出街常服",
       category: "casual",
       categoryLabel: "暗黑红格 · 甜酷",
-      image: "assets/images/look-casual.jpg",
+      image: "assets/images/look-casual.jpg?v=20261211b",
       date: "2026.06",
       location: "全套立绘 · Grok 黑红银链酷感灵感",
       tagTone: "obsidian",
@@ -178,7 +178,7 @@ window.SITE_DATA = {
       title: "月夜星河 · 靛蓝鎏金新中式",
       category: "hanfu",
       categoryLabel: "月夜靛金 · 新中式",
-      image: "assets/images/look-hanfu.jpg",
+      image: "assets/images/look-hanfu.jpg?v=20261211b",
       date: "2026.04",
       location: "全套立绘 · Kimi 星月夜空色系灵感",
       tagTone: "indigo",
@@ -196,7 +196,7 @@ window.SITE_DATA = {
       title: "焦糖文学 · 暖橘黑金复古咖啡馆",
       category: "cafe",
       categoryLabel: "焦糖黑金 · 文学风",
-      image: "assets/images/look-cafe.jpg",
+      image: "assets/images/look-cafe.jpg?v=20261211b",
       date: "2026.05",
       location: "全套立绘 · Claude 暖橙文学少女色系灵感",
       tagTone: "amber",
