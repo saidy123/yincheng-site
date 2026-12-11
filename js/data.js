@@ -17,56 +17,56 @@ window.SITE_DATA = {
     heroTitleMain: "理性写代码的程序员",
     heroTitleSub: "偏爱裙摆的穿搭玩家",
     subTitle: "白天落地制造业数字化与 AI 应用，下班切进自己的二次元小宇宙——在代码之外，认真记录穿搭、妆造与镜头里轻盈闪光的一面。",
-    heroBannerImage: "assets/images/hero-banner.jpg?v=20261211b",
-    heroImage: "assets/images/hero-portrait.jpg?v=20261211b",
+    heroBannerImage: "assets/images/hero-banner.jpg?v=20261211c",
+    heroImage: "assets/images/hero-portrait.jpg?v=20261211c",
     heroImageCaption: "看板主造型 · 粉蓝代码女仆立绘",
     // 首屏立绘展示台支持一键实时换装预览（类似二游/AI娘角色设定官网站）
     heroWardrobe: [
       {
         id: "maid",
         label: "粉蓝看板",
-        image: "assets/images/hero-portrait.jpg?v=20261211b",
+        image: "assets/images/hero-portrait.jpg?v=20261211c",
         caption: "看板主造型 · 粉蓝哥特代码女仆 + 小蓝鲸笔记本",
         tag: "Default Skin"
       },
       {
         id: "whale",
         label: "深海鲸蓝",
-        image: "assets/images/look-cosplay.jpg?v=20261211b",
-        caption: "DeepSeek 鲸鱼蓝灵感 · 钴蓝冰青长发 + 抱小蓝鲸女仆装",
+        image: "assets/images/look-cosplay.jpg?v=20261211c",
+        caption: "DeepSeek 鲸鱼蓝灵感 · 蓝发波浪披发 + 抱小蓝鲸女仆装",
         tag: "Ocean Blue"
       },
       {
         id: "jk",
-        label: "极光星芒",
-        image: "assets/images/look-jk.jpg?v=20261211b",
-        caption: "Gemini 极光蓝紫灵感 · 星芒水手服 + 蓝紫格纹 JK",
+        label: "极光马尾",
+        image: "assets/images/look-jk.jpg?v=20261211c",
+        caption: "Gemini 极光蓝紫灵感 · 元气高马尾 + 星芒学院 JK",
         tag: "Aurora JK"
       },
       {
-        id: "lolita",
-        label: "银白薄荷",
-        image: "assets/images/look-lolita.jpg?v=20261211b",
-        caption: "GPT 银白仙气灵感 · 银发薄荷浅紫蕾丝 Lolita 洋装",
-        tag: "Silver Lolita"
+        id: "minimax",
+        label: "珊瑚音浪",
+        image: "assets/images/look-minimax.jpg?v=20261211c",
+        caption: "MiniMax 全模态音浪灵感 · 珊瑚姬发式 + 耳机麦克风打歌服",
+        tag: "Coral Idol"
       },
       {
-        id: "hanfu",
-        label: "月夜靛金",
-        image: "assets/images/look-hanfu.jpg?v=20261211b",
-        caption: "Kimi 星月靛蓝灵感 · 夜空长发 + 鎏金星河新中式",
-        tag: "Moonlit Hanfu"
+        id: "qwen",
+        label: "紫云折扇",
+        image: "assets/images/look-qwen.jpg?v=20261211c",
+        caption: "通义千问 Qwen 灵感 · 优雅高盘丸子头 + 紫云折扇新东方礼服",
+        tag: "Qwen Violet"
       },
       {
-        id: "cafe",
-        label: "焦糖文学",
-        image: "assets/images/look-cafe.jpg?v=20261211b",
-        caption: "Claude 暖橘黑金灵感 · 焦糖长发贝雷帽 + 复古咖啡馆",
-        tag: "Amber Literary"
+        id: "glm",
+        label: "青蓝眼镜",
+        image: "assets/images/look-glm.jpg?v=20261211c",
+        caption: "智谱 GLM 理工学院灵感 · 外翻锁骨发半框眼镜 + 蓝图西装裙",
+        tag: "GLM Teal"
       }
     ],
     stats: [
-      { value: "7", label: "多巴胺多色系角色造型" },
+      { value: "10", label: "不同发型与多色系造型" },
       { value: "6", label: "落地制造业数字化项目" },
       { value: "6", label: "场企业 AI 实操培训" },
       { value: "∞", label: "代码与可爱的双倍热爱" }
@@ -75,9 +75,9 @@ window.SITE_DATA = {
     personas: {
       sweet: {
         badge: "CHARACTER SHEET · 另一面日常",
-        title: "多色假发 × 标志代码发卡的二次元造型面",
-        quote: "不设限单一色系——从深海鲸鱼蓝、极光蓝紫、银白薄荷，到暗黑黑红、月夜靛金与焦糖暖橘，每一套换装都是全新的心情开关。",
-        tags: ["深海蓝女仆", "极光星芒 JK", "银白 Lolita", "暗黑甜酷", "星月新中式", "焦糖文学风"],
+        title: "多变发型 × 多彩配色的二次元造型面",
+        quote: "不设限单一发色与发型——从长波浪、高马尾、双马尾、狼尾短发，到古风双髻、侧麻花辫、公主切、丸子头与半框眼镜锁骨发，每换一套都是全新的元气开关。",
+        tags: ["深海鲸蓝", "极光高马尾", "银白双马尾", "暗黑短发", "星月双髻", "珊瑚音浪", "紫云折扇", "青蓝眼镜"],
         currentMood: "隐藏设定：跳过诺神的秃头惩罚，悄悄点亮了「图灵的祝福」天赋树 ✨"
       },
       dev: {
@@ -91,13 +91,16 @@ window.SITE_DATA = {
   },
 
   lookbookCategories: [
-    { id: "all", label: "全部多彩造型" },
+    { id: "all", label: "全部 9 套造型" },
     { id: "cosplay", label: "深海鲸蓝" },
     { id: "jk", label: "极光 JK" },
     { id: "lolita", label: "银白 Lolita" },
     { id: "casual", label: "暗黑甜酷" },
     { id: "hanfu", label: "月夜新中式" },
-    { id: "cafe", label: "焦糖文学风" }
+    { id: "cafe", label: "焦糖文学" },
+    { id: "minimax", label: "珊瑚音浪" },
+    { id: "qwen", label: "紫云国风" },
+    { id: "glm", label: "青蓝学院" }
   ],
 
   lookbookItems: [
@@ -105,108 +108,162 @@ window.SITE_DATA = {
       id: "whale-cosplay",
       title: "深海鲸蓝 · 钴蓝波浪女仆装",
       category: "cosplay",
-      categoryLabel: "深海鲸蓝 · Cos",
-      image: "assets/images/look-cosplay.jpg?v=20261211b",
+      categoryLabel: "深海鲸蓝 · DeepSeek",
+      image: "assets/images/look-cosplay.jpg?v=20261211c",
       date: "2026.07",
-      location: "全套立绘 · DeepSeek 鲸鱼娘色系灵感",
+      location: "长波浪披发 · DeepSeek 鲸鱼娘色系灵感",
       tagTone: "sky",
-      caption: "平时项目里重度使用 DeepSeek 做企业知识问答，特意配了一整套钴蓝渐变冰青长发 + 蓝白波浪蕾丝女仆装，抱着小蓝鲸超治愈！",
+      caption: "平时项目里重度使用 DeepSeek 做企业知识问答，配了一整套钴蓝渐变冰青长卷发 + 蓝白波浪蕾丝女仆装，抱着小蓝鲸超治愈！",
       ootd: {
         top: "深海藏蓝泡泡袖女仆连衣裙 + 白色花边围裙与冰蓝缎带结",
         skirt: "双层深蓝冰青交叉绑带百褶裙摆 + 纯白蕾丝边",
-        wig: "钴蓝渐变水青色长卷发 + 深蓝双蝴蝶结 & <> 代码发卡",
+        wig: "钴蓝渐变水青色长卷披发 + 呆毛与深蓝双蝴蝶结",
         shoes: "白色提花过膝袜配蓝丝带 + 宝蓝色蝴蝶结玛丽珍鞋",
         makeup: "深海宝石蓝通透眼妆 + 眼下清甜元气颊彩"
       }
     },
     {
       id: "sakura-jk",
-      title: "极光星芒 · 蓝紫学院 JK 制服",
+      title: "极光星芒 · 元气高马尾 JK 制服",
       category: "jk",
-      categoryLabel: "极光蓝紫 · JK",
-      image: "assets/images/look-jk.jpg?v=20261211b",
+      categoryLabel: "极光高马尾 · Gemini",
+      image: "assets/images/look-jk.jpg?v=20261211c",
       date: "2026.06",
-      location: "全套立绘 · Gemini 极光星芒色系灵感",
+      location: "侧甩高马尾 · Gemini 极光星芒色系灵感",
       tagTone: "violet",
-      caption: "晴空蓝渐变紫罗兰长发配四角星芒领结扣，珍珠灰针织背心叠穿纯白水手服与蓝紫格裙，清澈又带点梦幻科技感。",
+      caption: "一头晴空蓝渐变紫罗兰高马尾在风里扬起，四角星发夹配蓝紫格纹百褶裙和学院书包，挥手打招呼元气感满分。",
       ootd: {
         top: "蓝边纯白水手衬衫 + 珍珠灰针织马甲 + 蓝紫渐变四角星领结",
         skirt: "皇家蓝 × 薰衣草紫 45cm 锋利百褶格裙",
-        wig: "晴空蓝渐变紫罗兰长发 + 四角星发饰 & <> 代码发卡",
-        shoes: "纯白紫丝带小腿袜 + 藏青色亮面学院乐福鞋 + 星芒书包",
-        makeup: "星光蓝紫细闪眼妆 + 清冷通透卧蚕提亮"
+        wig: "晴空蓝渐变紫罗兰高扎侧马尾 + 四角星发卡与 <> 代码发卡",
+        shoes: "纯白紫丝带小腿袜 + 藏青色亮面学院乐福鞋",
+        makeup: "星光蓝紫细闪眼妆 + 灵动清澈元气笑颜"
       }
     },
     {
       id: "strawberry-lolita",
-      title: "银白薄荷 · 圣洁蕾丝 Lolita",
+      title: "银白薄荷 · 螺旋双马尾 Lolita",
       category: "lolita",
-      categoryLabel: "银白薄荷 · Lolita",
-      image: "assets/images/look-lolita.jpg?v=20261211b",
+      categoryLabel: "银白双马尾 · GPT",
+      image: "assets/images/look-lolita.jpg?v=20261211c",
       date: "2026.05",
-      location: "全套立绘 · GPT 银白轻灵色系灵感",
+      location: "华丽螺旋双马尾 · GPT 银白轻灵色系灵感",
       tagTone: "matcha",
-      caption: "流光银白长发挑染淡淡浅紫，纯白繁复蕾丝公主裙点缀清凉薄荷绿缎带蝴蝶结，撑一把白蕾丝洋伞，通透得像云端精灵。",
+      caption: "蓬松优雅的银白螺旋大卷双马尾配薄荷青缎带蝴蝶结，提着纯白多层蕾丝裙摆撑一把白蕾丝洋伞，通透得像云端精灵。",
       ootd: {
         top: "纯白多层蕾丝泡泡袖 OP 洋装 + 薄荷青缎带立领蝴蝶结",
         skirt: "白紫双层蛋糕蕾丝裙摆 + 日常 48cm 轻盈软纱裙撑",
-        wig: "月光银白渐变淡紫长卷发 + 珍珠蕾丝 KC 发箍 & <> 发卡",
+        wig: "月光银白螺旋长卷双马尾 + 珍珠花边 KC 发箍",
         shoes: "白色暗花蕾丝连裤袜 + 银白蝴蝶结玛丽珍鞋",
         makeup: "清冷珠光白开水底妆 + 浅蓝紫晶莹眼妆"
       }
     },
     {
       id: "tokyo-casual",
-      title: "暗黑曜石 · 黑红甜酷出街常服",
+      title: "暗黑曜石 · 狼尾短发甜酷出街",
       category: "casual",
-      categoryLabel: "暗黑红格 · 甜酷",
-      image: "assets/images/look-casual.jpg?v=20261211b",
+      categoryLabel: "暗黑短发 · Grok",
+      image: "assets/images/look-casual.jpg?v=20261211c",
       date: "2026.06",
-      location: "全套立绘 · Grok 黑红银链酷感灵感",
+      location: "层次狼尾短发 · Grok 黑红银链酷感灵感",
       tagTone: "obsidian",
-      caption: "换掉软萌马卡龙，偶尔也要甜酷反差拉满！曜石黑短外套半露肩，配绯红领结、黑红格裙银链与黑透小腿袜，出街回头率爆表。",
+      caption: "利落飒爽的乌黑银灰挂耳染层次短发！曜石黑短外套半露肩配绯红领结、黑红格裙银链与黑透小腿袜，眨眼比耶甜酷拉满。",
       ootd: {
-        top: "曜石黑短款机能小外套 + 白蕾丝花边衬衣与绯红缎带结",
+        top: "曜石黑短款机能拉链外套 + 白蕾丝花边衬衣与绯红领结",
         skirt: "经典黑红格纹高腰百褶短裙 + 金属银裤链",
-        wig: "乌黑挑染银灰挂耳染长发 + 黑色双蝴蝶结 & <> 代码发卡",
-        shoes: "透肤黑色蝴蝶结中筒袜 + 厚底暗黑银扣玛丽珍鞋",
+        wig: "齐颈乌黑狼尾层次短发 + 银灰挂耳挑染",
+        shoes: "透肤黑色中筒袜 + 厚底暗黑银扣玛丽珍鞋",
         makeup: "绯红宝石系下至眼妆 + 飒爽微扬立体眉眼"
       }
     },
     {
       id: "peach-hanfu",
-      title: "月夜星河 · 靛蓝鎏金新中式",
+      title: "月夜星河 · 双环髻鎏金新中式",
       category: "hanfu",
-      categoryLabel: "月夜靛金 · 新中式",
-      image: "assets/images/look-hanfu.jpg?v=20261211b",
+      categoryLabel: "月夜双髻 · Kimi",
+      image: "assets/images/look-hanfu.jpg?v=20261211c",
       date: "2026.04",
-      location: "全套立绘 · Kimi 星月夜空色系灵感",
+      location: "古风双环髻 + 细编发 · Kimi 星月夜空灵感",
       tagTone: "indigo",
-      caption: "深邃夜空蓝黑长发配弯月珍珠发簪，靛蓝轻纱广袖上织满金色星图与云纹，手摇半透星月团扇，温柔又神秘。",
+      caption: "夜空蓝黑长发盘成对称古风双环髻，点缀弯月珍珠流苏发簪与双缕细麻花辫，舒展星河轻纱广袖摇着团扇，仙气十足。",
       ootd: {
-        top: "月夜靛蓝交领鎏金刺绣新中式上衣 + 星辰渐变薄纱广袖",
-        skirt: "靛金星月云纹短裙 + 玉佩流苏金色盘扣腰饰",
-        wig: "夜空蓝黑半扎双髻 + 弯月珍珠流苏发簪 & <> 代码发卡",
-        shoes: "白色蕾丝暗纹过膝袜 + 靛蓝金绣搭扣圆头鞋",
+        top: "月夜靛蓝交领鎏金刺绣新中式礼服 + 星辰薄纱飘带广袖",
+        skirt: "靛蓝月白双层星图长裙 + 金色弯月流苏腰链",
+        wig: "夜空蓝黑古风双环髻 + 双侧细长麻花辫与弯月发簪",
+        shoes: "白色蕾丝暗纹袜 + 靛蓝金绣搭扣圆头鞋",
         makeup: "星眸深靛蓝眼尾微晕染 + 清雅月光感提亮"
       }
     },
     {
       id: "weekend-cafe",
-      title: "焦糖文学 · 暖橘黑金复古咖啡馆",
+      title: "焦糖文学 · 侧麻花辫复古咖啡馆",
       category: "cafe",
-      categoryLabel: "焦糖黑金 · 文学风",
-      image: "assets/images/look-cafe.jpg?v=20261211b",
+      categoryLabel: "焦糖侧辫 · Claude",
+      image: "assets/images/look-cafe.jpg?v=20261211c",
       date: "2026.05",
-      location: "全套立绘 · Claude 暖橙文学少女色系灵感",
+      location: "贝雷帽 + 低侧麻花辫 · Claude 暖橙文学灵感",
       tagTone: "amber",
-      caption: "一头温柔琥珀焦糖橘长发配巧克力贝雷帽，象牙白衬衣搭炭黑金纹背带长裙，捧着精装笔记与冰拿铁，安静又耐看。",
+      caption: "暖橘长发松松编成一条温柔低侧麻花辫，戴上巧克力羊毛贝雷帽，怀抱精装笔记本与冰焦糖拿铁，安静耐看又有书卷气。",
       ootd: {
         top: "象牙白花边褶皱衬衣 + 焦糖砖红缎带结 + 深棕羊毛贝雷帽",
         skirt: "炭黑色金边刺绣高腰背带百褶中长裙",
-        wig: "琥珀暖橘色柔顺波浪长发 + 银色 <> 代码发卡",
+        wig: "琥珀暖橘色温柔低侧麻花辫 + 丝绒砖红发带",
         shoes: "奶油米白中筒袜 + 复古焦糖棕乐福鞋 + 银黑旁轴相机",
         makeup: "暖琥珀大地色清透眼妆 + 奶茶杏子温柔腮红"
+      }
+    },
+    {
+      id: "minimax-idol",
+      title: "珊瑚音浪 · 姬发式全模态打歌服",
+      category: "minimax",
+      categoryLabel: "珊瑚音浪 · MiniMax",
+      image: "assets/images/look-minimax.jpg?v=20261211c",
+      date: "2026.08",
+      location: "一刀切直发姬发式 · MiniMax 语音视频全模态灵感",
+      tagTone: "coral",
+      caption: "致敬全模态音视频创作！利落一刀切珊瑚橘渐变洋红直发公主切，颈挂潮酷耳机、手持星光麦克风，百褶裙边印满彩色均衡器声波。",
+      ootd: {
+        top: "纯白珊瑚拼色短款打歌外套 + 潮酷头戴耳机与星光手麦",
+        skirt: "白色音浪频谱印花百褶短裙 + 幻彩半透镭射裙边",
+        wig: "珊瑚橘渐变洋红直发姬发式（公主切）+ 彩色音符发卡",
+        shoes: "不对称音符撞色长筒袜 + 珊瑚白厚底潮流运动鞋",
+        makeup: "活力珊瑚西柚元气眼妆 + 舞台细闪高光"
+      }
+    },
+    {
+      id: "qwen-violet",
+      title: "紫云折扇 · 高盘丸子头东方雅韵",
+      category: "qwen",
+      categoryLabel: "紫云雅韵 · 千问 Qwen",
+      image: "assets/images/look-qwen.jpg?v=20261211c",
+      date: "2026.08",
+      location: "优雅高盘丸子头 · 通义千问星云紫东方灵感",
+      tagTone: "violet",
+      caption: "端庄灵动的通义星云紫高盘单丸子头，缀着银珠发簪与飘逸淡紫丝带；身着银线祥云纹轻纱东方礼服、轻执紫云折扇，温润又从容。",
+      ootd: {
+        top: "星云紫珍珠立领盘扣东方上衣 + 银白祥云纹短袖罩衫",
+        skirt: "不对称紫白轻纱祥云纹叠层短裙 + 紫银流苏腰饰",
+        wig: "皇家紫罗兰高盘单丸子头 + 珍珠银簪与飘逸紫缎带",
+        shoes: "纯白花边蕾丝短袜 + 紫罗兰刺绣圆头玛丽珍鞋",
+        makeup: "清雅丁香紫晕染眼妆 + 温柔豆沙粉唇色"
+      }
+    },
+    {
+      id: "glm-teal",
+      title: "青蓝蓝图 · 眼镜锁骨发科技学院",
+      category: "glm",
+      categoryLabel: "青蓝知性 · 智谱 GLM",
+      image: "assets/images/look-glm.jpg?v=20261211c",
+      date: "2026.09",
+      location: "外翻锁骨发 + 半框眼镜 · 智谱 GLM / ZCode 灵感",
+      tagTone: "teal",
+      caption: "清冷知性的湖水青蓝外翻锁骨中短发配细边银框眼镜，一手怀抱透明科技蓝图平板、一手轻推镜框，把硬核理工学姐范拿捏得死死的。",
+      ootd: {
+        top: "炭灰湖青滚边修身学院西装外套 + 象牙白衬衣与青蓝领带",
+        skirt: "炭灰拼湖青风琴百褶学院短裙 + 透明发光蓝图平板",
+        wig: "湖水青蓝渐变外翻锁骨中短发 + 银色细边半框眼镜",
+        shoes: "纯白竖纹中筒袜 + 青白拼色学院乐福鞋",
+        makeup: "清透伪素颜裸妆 + 翡翠青透亮清冷眼眸"
       }
     }
   ],

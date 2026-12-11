@@ -148,7 +148,7 @@
     )
     .join("");
 
-  const VALID_TONES = new Set(["sky", "matcha", "violet", "amber", "indigo", "obsidian"]);
+  const VALID_TONES = new Set(["sky", "matcha", "violet", "amber", "indigo", "obsidian", "coral", "teal"]);
   function toneClass(tone) {
     return VALID_TONES.has(tone) ? ` ${tone}` : "";
   }

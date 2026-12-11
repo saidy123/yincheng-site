@@ -438,6 +438,16 @@ body.petals-off #petals-canvas {
   color: #9f1239;
 }
 
+.chip.coral {
+  background: #fff0eb;
+  color: #e14d3d;
+}
+
+.chip.teal {
+  background: #e6f9f9;
+  color: #0e7490;
+}
+
 /* Modals (Lookbook Lightbox & Journal Reader) */
 .modal-backdrop {
   position: fixed;
