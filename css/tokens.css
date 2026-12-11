@@ -1,0 +1,61 @@
+/* ==========================================================================
+   Design Tokens — Crystal White × Sakura Pink × Whale Sky-Blue ACG Aesthetic
+   (Inspired by viral DeepSeek Whale-chan / Claude / GPT Anime Character Sites)
+   ========================================================================== */
+
+:root {
+  /* Luminous Pure White & Pastel Sky-Sakura Palette */
+  --bg-canvas: #f9fbff;
+  --bg-blush: #fff3f8;
+  --bg-sky: #f1f7ff;
+  --bg-mint: #effaf7;
+  --bg-card: #ffffff;
+
+  --pink-primary: #ec5c96;
+  --pink-deep: #d13d7a;
+  --pink-soft: #fbd2e4;
+  --pink-mist: #fff0f6;
+
+  --sky-primary: #3b82f6;
+  --sky-deep: #2563c9;
+  --sky-soft: #d7e8ff;
+  --sky-mist: #edf5ff;
+
+  --matcha-accent: #279c8c;
+  --matcha-deep: #1d7a6d;
+  --matcha-soft: #e6f7f4;
+
+  --text-main: #25283d;
+  --text-secondary: #525770;
+  --text-muted: #7c829e;
+
+  --border-paper: rgba(186, 198, 224, 0.42);
+  --border-pink: rgba(236, 92, 150, 0.28);
+  --border-sky: rgba(59, 130, 246, 0.25);
+  --border-matcha: rgba(39, 156, 140, 0.26);
+
+  /* Crisp Translucent Anime UI Shadows */
+  --shadow-soft: 0 10px 30px -14px rgba(59, 86, 148, 0.14), 0 2px 8px -2px rgba(236, 92, 150, 0.06);
+  --shadow-lift: 0 20px 42px -14px rgba(59, 86, 148, 0.22), 0 6px 16px -6px rgba(236, 92, 150, 0.14);
+  --shadow-stage: 0 18px 46px -18px rgba(72, 92, 150, 0.2), 0 3px 10px rgba(236, 92, 150, 0.08);
+
+  /* Typography */
+  --font-display: "Noto Serif SC", "Songti SC", "STSong", serif;
+  --font-body: "Quicksand", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Spacing & Sizing */
+  --container-max: 1180px;
+  --container-reading: 740px;
+  --nav-height: 72px;
+
+  --radius-sm: 10px;
+  --radius-md: 20px;
+  --radius-lg: 28px;
+  --radius-pill: 999px;
+
+  /* Motion */
+  --ease-soft: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 180ms;
+  --duration-med: 320ms;
+}

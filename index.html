@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>尹成 · Code &amp; Ribbon｜程序员 × 女装大佬个人主页</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Ccircle cx='18' cy='18' r='17' fill='%23fff0f6'/%3E%3Cpath d='M18 18C12 12 5 11 5 16.5C5 21.5 11.5 21.5 18 18Z' fill='%23ec5c96'/%3E%3Cpath d='M18 18C24 12 31 11 31 16.5C31 21.5 24.5 21.5 18 18Z' fill='%233b82f6'/%3E%3Ccircle cx='18' cy='18' r='3' fill='%23d13d7a'/%3E%3C/svg%3E" />
+  <meta name="description" content="尹成的个人展示网站：白天落地制造业数字化与 AI 应用，下班切换二次元女装大佬形态。包含全套动漫换装立绘、妆造好物、桌搭、兴趣爱好、生活随笔与 6 个真实项目案例。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@600;700&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/home.css" />
+</head>
+<body>
+  <canvas id="petals-canvas" aria-hidden="true"></canvas>
+
+  <!-- Sticky Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#hero" class="brand-link" id="brand-home-link">
+        <svg class="brand-bow" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <path d="M18 18C12 12 4.5 10.5 4.5 16.5C4.5 22 11.5 22 18 18Z" fill="currentColor" fill-opacity="0.22" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+          <path d="M18 18C24 12 31.5 10.5 31.5 16.5C31.5 22 24.5 22 18 18Z" fill="currentColor" fill-opacity="0.22" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+          <path d="M16.5 20L11 30.5M19.5 20L25 30.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          <circle cx="18" cy="18" r="3" fill="currentColor"/>
+        </svg>
+        <span id="brand-name-text">尹成</span>
+        <span class="brand-sub">&lt;Code &amp; Ribbon/&gt;</span>
+      </a>
+
+      <nav class="main-nav" aria-label="主导航">
+        <a href="#hero" class="nav-link active">首页</a>
+        <a href="#lookbook" class="nav-link">换装立绘</a>
+        <a href="#gear" class="nav-link">妆造与桌搭</a>
+        <a href="#hobbies" class="nav-link">兴趣日常</a>
+        <a href="#projects" class="nav-link">技术作品</a>
+        <a href="#connect" class="nav-link">联系问答</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="petal-toggle" id="petal-toggle-btn" aria-pressed="true" aria-label="切换樱花飘落氛围">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2.5C14.8 5.2 17 8.4 17 12C17 15.6 14.8 18.8 12 21.5C9.2 18.8 7 15.6 7 12C7 8.4 9.2 5.2 12 2.5Z"/>
+          </svg>
+          <span>花瓣氛围</span>
+        </button>
+
+        <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="打开导航菜单" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="mobile-nav" id="mobile-nav" aria-label="移动端导航">
+    <a href="#hero" class="nav-link">首页</a>
+    <a href="#lookbook" class="nav-link">换装立绘</a>
+    <a href="#gear" class="nav-link">妆造与桌搭</a>
+    <a href="#hobbies" class="nav-link">兴趣日常</a>
+    <a href="#journal" class="nav-link">双面随笔</a>
+    <a href="#projects" class="nav-link">技术作品</a>
+    <a href="#sharing" class="nav-link">AI 分享</a>
+    <a href="#connect" class="nav-link">联系问答</a>
+  </nav>
+
+  <main>
+    <!-- 1. Hero Character Stage -->
+    <section id="hero" class="hero-section">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <code class="hero-code-note" id="hero-code-note"></code>
+            <h1 class="hero-title" id="hero-title"></h1>
+            <p class="hero-subtitle" id="hero-subtitle"></p>
+
+            <div class="hero-actions">
+              <a href="#lookbook" class="btn btn-primary" id="cta-lookbook">欣赏换装立绘</a>
+              <a href="#projects" class="btn btn-sky" id="cta-projects">查看硬核项目</a>
+            </div>
+
+            <!-- Interactive Dual Persona Spec Card -->
+            <div class="persona-switcher" id="persona-switcher" data-mode="sweet">
+              <div class="persona-switcher-top">
+                <div class="persona-tabs" role="tablist" aria-label="双面人设切换">
+                  <button type="button" class="persona-tab-btn active" role="tab" aria-selected="true" data-persona="sweet" id="tab-persona-sweet">女装大佬面</button>
+                  <button type="button" class="persona-tab-btn" role="tab" aria-selected="false" data-persona="dev" id="tab-persona-dev">程序员技术面</button>
+                </div>
+                <span class="persona-badge" id="persona-badge"></span>
+              </div>
+              <p class="persona-quote" id="persona-quote"></p>
+              <div class="persona-tags" id="persona-tags"></div>
+              <p class="persona-mood" id="persona-mood"></p>
+            </div>
+          </div>
+
+          <!-- Standing Tachie Live Wardrobe Stage -->
+          <div class="hero-visual">
+            <div class="hero-stage">
+              <div class="hero-stage-bar">
+                <span class="hero-stage-label">CHARACTER TACHIE · LIVE WARDROBE</span>
+                <span class="hero-stage-tag" id="hero-skin-tag">Default Skin</span>
+              </div>
+              <div class="hero-photo-wrap">
+                <img id="hero-portrait-img" src="assets/images/hero-portrait.jpg" alt="尹成二次元女装大佬全身立绘" />
+              </div>
+              <p class="hero-caption-line" id="hero-caption-line"></p>
+              <div class="wardrobe-bar" id="hero-wardrobe-bar" role="group" aria-label="首屏立绘一键换装"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-stats" id="hero-stats"></div>
+      </div>
+    </section>
+
+    <div class="lace-divider" aria-hidden="true">
+      <svg viewBox="0 0 1200 18" preserveAspectRatio="none">
+        <path d="M0,18 Q15,2 30,18 Q45,2 60,18 Q75,2 90,18 Q105,2 120,18 Q135,2 150,18 Q165,2 180,18 Q195,2 210,18 Q225,2 240,18 Q255,2 270,18 Q285,2 300,18 Q315,2 330,18 Q345,2 360,18 Q375,2 390,18 Q405,2 420,18 Q435,2 450,18 Q465,2 480,18 Q495,2 510,18 Q525,2 540,18 Q555,2 570,18 Q585,2 600,18 Q615,2 630,18 Q645,2 660,18 Q675,2 690,18 Q705,2 720,18 Q735,2 750,18 Q765,2 780,18 Q795,2 810,18 Q825,2 840,18 Q855,2 870,18 Q885,2 900,18 Q915,2 930,18 Q945,2 960,18 Q975,2 990,18 Q1005,2 1020,18 Q1035,2 1050,18 Q1065,2 1080,18 Q1095,2 1110,18 Q1125,2 1140,18 Q1155,2 1170,18 Q1185,2 1200,18 L1200,18 L0,18 Z" fill="currentColor"/>
+      </svg>
+    </div>
+
+    <!-- 2. Lookbook / Tachie Gallery -->
+    <section id="lookbook" class="section section-blush">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">Lookbook &amp; Character Wardrobe</span>
+          <h2 class="section-title">女装换装图鉴</h2>
+          <p class="section-desc">按风格收录我的全套二次元角色立绘与穿搭造型——点击任意造型卡片即可打开高清大图与完整 OOTD 拆解清单（后续也可一键换成真人写真）。</p>
+        </div>
+
+        <div class="filter-bar" id="lookbook-filters" role="group" aria-label="穿搭风格筛选"></div>
+        <div class="lookbook-grid" id="lookbook-grid"></div>
+      </div>
+    </section>
+
+    <!-- 3. Beauty Notes & Anime Dev Desk Gear -->
+    <section id="gear" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow sky">Styling Notes &amp; Creator Desk</span>
+          <h2 class="section-title">妆造心得与双面好物装备</h2>
+          <p class="section-desc">一边认真研究底妆遮瑕、假发打理与显瘦选裙公式，一边打造粉蓝撞色的二次元程序员治愈桌面与 AI 工作流。</p>
+        </div>
+
+        <div class="gear-tabs" role="tablist" aria-label="妆造心得与程序员装备切换">
+          <button type="button" class="gear-tab-btn active" role="tab" aria-selected="true" data-gear-tab="beauty" id="gear-tab-beauty">变美秘籍 · 妆造与爱用</button>
+          <button type="button" class="gear-tab-btn" role="tab" aria-selected="false" data-gear-tab="dev" id="gear-tab-dev">码农基地 · 桌搭与 AI 装备</button>
+        </div>
+
+        <div class="gear-panel" id="gear-panel-beauty" role="tabpanel" aria-labelledby="gear-tab-beauty">
+          <div class="beauty-grid" id="beauty-notes-grid"></div>
+          <div class="favorites-strip" id="beauty-favorites-strip"></div>
+        </div>
+
+        <div class="gear-panel" id="gear-panel-dev" role="tabpanel" aria-labelledby="gear-tab-dev" hidden>
+          <div class="desk-showcase" id="desk-showcase"></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="lace-divider sky" aria-hidden="true">
+      <svg viewBox="0 0 1200 18" preserveAspectRatio="none">
+        <path d="M0,18 Q15,2 30,18 Q45,2 60,18 Q75,2 90,18 Q105,2 120,18 Q135,2 150,18 Q165,2 180,18 Q195,2 210,18 Q225,2 240,18 Q255,2 270,18 Q285,2 300,18 Q315,2 330,18 Q345,2 360,18 Q375,2 390,18 Q405,2 420,18 Q435,2 450,18 Q465,2 480,18 Q495,2 510,18 Q525,2 540,18 Q555,2 570,18 Q585,2 600,18 Q615,2 630,18 Q645,2 660,18 Q675,2 690,18 Q705,2 720,18 Q735,2 750,18 Q765,2 780,18 Q795,2 810,18 Q825,2 840,18 Q855,2 870,18 Q885,2 900,18 Q915,2 930,18 Q945,2 960,18 Q975,2 990,18 Q1005,2 1020,18 Q1035,2 1050,18 Q1065,2 1080,18 Q1095,2 1110,18 Q1125,2 1140,18 Q1155,2 1170,18 Q1185,2 1200,18 L1200,18 L0,18 Z" fill="currentColor"/>
+      </svg>
+    </div>
+
+    <!-- 4. Hobbies Wall -->
+    <section id="hobbies" class="section section-sky">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">Interests &amp; Daily Vibes</span>
+          <h2 class="section-title">不止代码与裙摆 · 个人爱好墙</h2>
+          <p class="section-desc">二次元追番与 AI 娘梗图、人像摄影调色、音游与换装收集、不同状态切换的 BGM 歌单，还有周末甜品咖啡馆巡礼。</p>
+        </div>
+
+        <div class="hobbies-grid" id="hobbies-grid"></div>
+      </div>
+    </section>
+
+    <!-- 5. Dual-Life Timeline & Journal -->
+    <section id="journal" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">Timeline &amp; Journal</span>
+          <h2 class="section-title">双面成长轨与生活随笔</h2>
+          <p class="section-desc">左手制造业数字化与 AI 实操，右手二次元女装与镜头记录——这两条线并行交织，凑成了现在很喜欢自己的模样。</p>
+        </div>
+
+        <div class="journal-layout">
+          <div>
+            <ol class="timeline-list" id="timeline-list"></ol>
+          </div>
+          <div class="journal-cards" id="journal-cards"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Hardcore Programmer Portfolio & AI Sharing -->
+    <section id="projects" class="section section-matcha">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow sky">Hardcore Contrast · Manufacturing &amp; AI</span>
+          <h2 class="section-title" id="work-heading"></h2>
+          <p class="section-desc" id="work-subheading"></p>
+        </div>
+
+        <div class="work-intro-card reveal">
+          <span class="work-quote-mark" aria-hidden="true">&lt;/&gt;</span>
+          <p id="work-methodology"></p>
+        </div>
+
+        <div class="projects-grid" id="projects-grid"></div>
+
+        <div id="sharing" class="sharing-block reveal">
+          <div class="sharing-head">
+            <div>
+              <span class="section-eyebrow sky">AI Enablement &amp; Workshops</span>
+              <h3 id="sharing-headline"></h3>
+              <p class="sharing-lead" id="sharing-intro"></p>
+            </div>
+            <span class="chip sky">6 场企业内训实战</span>
+          </div>
+          <div class="sharing-grid" id="sharing-grid"></div>
+          <div class="sharing-handover" id="sharing-handover"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. FAQ & Social Cards -->
+    <section id="connect" class="section section-blush">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">FAQ &amp; Connect</span>
+          <h2 class="section-title">趣味问答与社媒名片</h2>
+          <p class="section-desc">不管是想聊女装穿搭、二次元立绘、约拍互勉，还是交流制造业数字化与 AI 落地经验，都欢迎随时来打招呼！</p>
+        </div>
+
+        <div class="connect-grid">
+          <div class="faq-list" id="faq-list"></div>
+          <div class="socials-grid" id="socials-grid"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong id="footer-brand">尹成 · Code &amp; Ribbon</strong>
+        <p class="footer-note">白天搞定 MES 与 AI 系统，下班穿最喜欢的裙子。所有内容均可在 js/data.js 中一键维护。</p>
+      </div>
+      <div class="footer-links">
+        <a href="#hero">回到顶部</a>
+        <a href="#lookbook">换装立绘</a>
+        <a href="#hobbies">爱好墙</a>
+        <a href="#projects">项目作品</a>
+        <a href="#connect">联系我</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lookbook Lightbox Modal -->
+  <div class="modal-backdrop" id="lightbox-modal" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" hidden>
+    <div class="modal-panel">
+      <button type="button" class="modal-close" id="lightbox-close" aria-label="关闭大图">×</button>
+      <div class="lightbox-layout">
+        <div class="lightbox-media">
+          <button type="button" class="lightbox-nav-btn lightbox-prev" id="lightbox-prev" aria-label="上一套造型">‹</button>
+          <img id="lightbox-img" src="" alt="" />
+          <button type="button" class="lightbox-nav-btn lightbox-next" id="lightbox-next" aria-label="下一套造型">›</button>
+        </div>
+        <div class="lightbox-info">
+          <div>
+            <span class="chip" id="lightbox-cat"></span>
+          </div>
+          <h3 class="lightbox-title" id="lightbox-title"></h3>
+          <p class="lightbox-sub" id="lightbox-sub"></p>
+          <p class="lightbox-caption" id="lightbox-caption"></p>
+          <ul class="ootd-list" id="lightbox-ootd"></ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Journal Reader Modal -->
+  <div class="modal-backdrop" id="reader-modal" role="dialog" aria-modal="true" aria-labelledby="reader-title" hidden>
+    <div class="modal-panel">
+      <button type="button" class="modal-close" id="reader-close" aria-label="关闭随笔阅读">×</button>
+      <article class="reader-body">
+        <span class="chip" id="reader-tag"></span>
+        <h3 class="reader-title" id="reader-title"></h3>
+        <div class="reader-meta" id="reader-meta"></div>
+        <div class="reader-content" id="reader-content"></div>
+      </article>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/petals.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

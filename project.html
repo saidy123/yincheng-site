@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>项目详情｜尹成 · Code &amp; Ribbon</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Ccircle cx='18' cy='18' r='17' fill='%23fff0f6'/%3E%3Cpath d='M18 18C12 12 5 11 5 16.5C5 21.5 11.5 21.5 18 18Z' fill='%23ec5c96'/%3E%3Cpath d='M18 18C24 12 31 11 31 16.5C31 21.5 24.5 21.5 18 18Z' fill='%233b82f6'/%3E%3Ccircle cx='18' cy='18' r='3' fill='%23d13d7a'/%3E%3C/svg%3E" />
+  <meta name="description" content="尹成制造业数字化与 AI 应用项目详情复盘，包含问题场景、处理办法、验证结果与脱敏业务示意图。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@600;700&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/project.css" />
+</head>
+<body>
+  <canvas id="petals-canvas" aria-hidden="true"></canvas>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-link">
+        <svg class="brand-bow" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <path d="M18 18C12 12 4.5 10.5 4.5 16.5C4.5 22 11.5 22 18 18Z" fill="currentColor" fill-opacity="0.22" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+          <path d="M18 18C24 12 31.5 10.5 31.5 16.5C31.5 22 24.5 22 18 18Z" fill="currentColor" fill-opacity="0.22" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+          <path d="M16.5 20L11 30.5M19.5 20L25 30.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          <circle cx="18" cy="18" r="3" fill="currentColor"/>
+        </svg>
+        <span id="brand-name-text">尹成</span>
+        <span class="brand-sub">&lt;Code &amp; Ribbon/&gt;</span>
+      </a>
+
+      <nav class="main-nav" aria-label="主导航">
+        <a href="index.html#hero" class="nav-link">首页</a>
+        <a href="index.html#lookbook" class="nav-link">换装立绘</a>
+        <a href="index.html#gear" class="nav-link">妆造与桌搭</a>
+        <a href="index.html#projects" class="nav-link active">技术作品</a>
+        <a href="index.html#sharing" class="nav-link">AI 分享</a>
+        <a href="index.html#connect" class="nav-link">联系问答</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="petal-toggle" id="petal-toggle-btn" aria-pressed="true" aria-label="切换樱花飘落氛围">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2.5C14.8 5.2 17 8.4 17 12C17 15.6 14.8 18.8 12 21.5C9.2 18.8 7 15.6 7 12C7 8.4 9.2 5.2 12 2.5Z"/>
+          </svg>
+          <span>花瓣氛围</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="project-main">
+    <div class="project-shell">
+      <a href="index.html#projects" class="back-crumb" id="back-to-projects-top">← 返回项目列表</a>
+
+      <section class="project-hero-card">
+        <div class="project-hero-meta">
+          <span class="chip sky" id="proj-category"></span>
+          <span class="chip matcha" id="proj-badge"></span>
+        </div>
+        <h1 id="proj-title"></h1>
+        <p class="project-summary-lead" id="proj-summary"></p>
+        <div class="project-highlights" id="proj-highlights"></div>
+      </section>
+
+      <article class="project-article">
+        <div class="article-body">
+          <div class="article-block">
+            <h2>业务问题与现场背景</h2>
+            <p id="proj-problem"></p>
+          </div>
+          <div class="article-block">
+            <h2>我的处理办法</h2>
+            <p id="proj-solution"></p>
+          </div>
+          <div class="article-block">
+            <h2>验收与验证结果</h2>
+            <p id="proj-verification"></p>
+          </div>
+        </div>
+      </article>
+
+      <section class="diagram-section" id="proj-diagram-section">
+        <div class="diagram-head">
+          <h2 id="proj-diagram-title">脱敏业务示意</h2>
+          <span class="diagram-note">演示数据 · 已做脱敏处理</span>
+        </div>
+        <div id="proj-diagram-mount"></div>
+      </section>
+
+      <nav class="project-bottom-nav" aria-label="项目上下篇导航">
+        <a href="index.html#projects" class="btn btn-sky" id="prev-project-link">← 上一个项目</a>
+        <a href="index.html#projects" class="btn btn-primary" id="return-projects-bottom">返回项目</a>
+        <a href="index.html#projects" class="btn btn-sky" id="next-project-link">下一个项目 →</a>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>尹成 · Code &amp; Ribbon</strong>
+        <p class="footer-note">制造业数字化与 AI 应用案例详情页 · 返回首页可继续欣赏换装立绘与个人日常。</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">返回首页</a>
+        <a href="index.html#lookbook">换装立绘</a>
+        <a href="index.html#projects">全部项目</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/petals.js"></script>
+  <script src="js/project.js"></script>
+</body>
+</html>
